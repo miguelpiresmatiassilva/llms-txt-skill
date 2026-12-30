@@ -1,0 +1,29 @@
+# {{Nome do Negócio}}
+
+> {{Resumo de 1-2 linhas: o que faz, para quem, onde atende.}}
+
+## Serviços
+- {{Serviço 1}} — {{descrição curta e factual}}
+- {{Serviço 2}} — {{descrição curta e factual}}
+- {{Serviço 3}} — {{descrição curta e factual}}
+
+## Área e horários
+- Área de atendimento: {{cidade/região real}}
+- Horário: {{dias e horas reais, ex.: todos os dias, das 07h às 22h}}
+
+## Contato
+- WhatsApp/telefone: {{(DD) 90000-0000}}
+- Instagram: {{@perfil}}
+- Site: {{https://dominio/}}
+
+## Perguntas frequentes
+### {{Pergunta que um cliente faria a uma IA e que geraria contato?}}
+{{Resposta curta com fatos e o contato.}}
+
+### {{Outra pergunta provável?}}
+{{Resposta curta com fatos.}}
+
+## Links
+- [Início]({{https://dominio/}})
+- [Serviços]({{https://dominio/#servicos}})
+- [Contato]({{https://dominio/#contato}})
